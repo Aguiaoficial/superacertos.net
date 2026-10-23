@@ -1,461 +1,105 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Meta tags SEO para o domínio superacertos.net -->
-    <title>Super Acerto - Plataforma Oficial de Apostas Online</title>
-    <meta name="description" content="Acesse a plataforma Super Acertos Net. Faça suas apostas com total segurança, suporte rápido via WhatsApp e bônus exclusivo de boas-vindas.">
-    <meta name="keywords" content="super acertos net, superacertos net, banca super acertos, apostas online, jogar super acertos">
-    
-    <!-- Prevenção de Cache -->
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-    <meta http-equiv="Pragma" content="no-cache">
-    <meta http-equiv="Expires" content="0">
-    
-    <!-- Open Graph / Redes Sociais -->
-    <meta property="og:title" content="Super Acertos Net - Portal Oficial de Apostas">
-    <meta property="og:description" content="Divirta-se na Super Acertos Net. As melhores cotas e bônus especiais para novos cadastros.">
-    <meta property="og:url" content="https://superacertos.net">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="https://superacertos.net/logo.webp">
-    <link rel="canonical" href="https://superacertos.net">
-
-    <!-- Fontes e Estilos -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Google Analytics (Tag Manager) -->
-    <script defer async src="https://www.googletagmanager.com/gtag/js?id=G-V0N3WWWQ7V"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-V0N3WWWQ7V');
-    </script>
-
-    <!-- Schema.org (Dados Estruturados) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Super Acertos Net",
-      "url": "https://superacertos.net",
-      "logo": "https://superacertos.net/logo.webp",
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": "+5583993370071",
-        "contactType": "Atendimento ao Cliente"
-      }
-    }
-    </script>
-
-    <style>
-        *, *::before, *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        :root {
-            --primary: #f59e0b;
-            --primary-hover: #d97706;
-            --bg-dark: #0f172a;
-            --bg-card: #1e293b;
-            --text-light: #f8fafc;
-            --text-muted: #94a3b8;
-            --border-color: #334155;
-            --whatsapp-green: #25d366;
-            --whatsapp-hover: #128c7e;
-        }
-
-        body, html {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--bg-dark);
-            color: var(--text-light);
-            height: 100vh;
-            display: flex;
-            flex-direction: column;
-            overflow-x: hidden;
-        }
-
-        /* Topbar / Header */
-        header {
-            background: var(--bg-card);
-            border-bottom: 1px solid var(--border-color);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 10px 20px;
-            height: 56px;
-            position: sticky;
-            top: 0;
-            z-index: 50;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-        }
-
-        .brand-logo {
-            font-weight: 700;
-            font-size: 1.1rem;
-            color: var(--primary);
-            letter-spacing: 0.5px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .brand-badge {
-            background: rgba(245, 158, 11, 0.15);
-            color: var(--primary);
-            font-size: 0.75rem;
-            padding: 3px 8px;
-            border-radius: 12px;
-            border: 1px solid rgba(245, 158, 11, 0.3);
-        }
-
-        /* Main Container */
-        #main-content {
-            flex: 1;
-            overflow-y: auto;
-            padding-bottom: 60px;
-        }
-
-        .view-section {
-            width: 100%;
-            display: none;
-            animation: fadeIn 0.25s ease-in-out;
-        }
-
-        .view-section.active {
-            display: block;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(4px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* Container do Iframe */
-        #iframe-container {
-            width: 100%;
-            height: calc(100vh - 116px);
-            min-height: 550px;
-        }
-
-        iframe {
-            width: 100%;
-            height: 100%;
-            border: none;
-            display: block;
-        }
-
-        /* Card de Informações / Sobre */
-        .info-container {
-            max-width: 650px;
-            margin: 20px auto;
-            padding: 0 16px;
-        }
-
-        .info-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 16px;
-            padding: 24px;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
-        }
-
-        .info-card h2 {
-            color: var(--primary);
-            font-size: 1.4rem;
-            margin-bottom: 12px;
-            font-weight: 700;
-        }
-
-        .info-card p {
-            color: var(--text-muted);
-            font-size: 0.95rem;
-            line-height: 1.6;
-            margin-bottom: 16px;
-        }
-
-        /* Banner de Bônus */
-        .promo-box {
-            background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(217, 119, 6, 0.05));
-            border-left: 4px solid var(--primary);
-            border-radius: 8px;
-            padding: 16px;
-            margin: 20px 0;
-        }
-
-        .promo-box h3 {
-            color: var(--primary);
-            font-size: 1.05rem;
-            margin-bottom: 10px;
-        }
-
-        .promo-list {
-            list-style: none;
-        }
-
-        .promo-list li {
-            font-size: 0.9rem;
-            color: var(--text-light);
-            margin-bottom: 8px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        /* Tabela de Valores */
-        .table-wrapper {
-            overflow-x: auto;
-            margin: 20px 0;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            text-align: left;
-            font-size: 0.9rem;
-        }
-
-        th {
-            background: rgba(255, 255, 255, 0.05);
-            color: var(--primary);
-            padding: 12px 16px;
-            font-weight: 600;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        td {
-            padding: 10px 16px;
-            border-bottom: 1px solid var(--border-color);
-            color: var(--text-light);
-        }
-
-        tr:last-child td {
-            border-bottom: none;
-        }
-
-        /* Botão WhatsApp */
-        .btn-whatsapp {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            width: 100%;
-            background: var(--whatsapp-green);
-            color: #fff;
-            font-weight: 600;
-            padding: 14px;
-            border-radius: 10px;
-            border: none;
-            cursor: pointer;
-            text-decoration: none;
-            transition: background 0.2s, transform 0.1s;
-            margin-top: 16px;
-            font-size: 0.95rem;
-        }
-
-        .btn-whatsapp:hover {
-            background: var(--whatsapp-hover);
-        }
-
-        .btn-whatsapp:active {
-            transform: scale(0.98);
-        }
-
-        /* Navegação Inferior (Footer) */
-        footer {
-            background: var(--bg-card);
-            border-top: 1px solid var(--border-color);
-            position: fixed;
-            bottom: 0;
-            width: 100%;
-            height: 60px;
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-            padding: 6px;
-            z-index: 50;
-        }
-
-        .nav-btn {
-            background: transparent;
-            border: none;
-            color: var(--text-muted);
-            font-size: 0.85rem;
-            font-weight: 600;
-            padding: 8px 16px;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: all 0.2s;
-            flex: 1;
-            max-width: 200px;
-            text-align: center;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-        }
-
-        .nav-btn:hover {
-            color: var(--text-light);
-            background: rgba(255, 255, 255, 0.05);
-        }
-
-        .nav-btn.active {
-            color: var(--primary);
-            background: rgba(245, 158, 11, 0.12);
-        }
-
-        .error-msg {
-            color: #ef4444;
-            padding: 12px;
-            text-align: center;
-            background: rgba(239, 68, 68, 0.1);
-            border-radius: 8px;
-            margin: 10px;
-        }
-
-        @media (max-width: 600px) {
-            #iframe-container {
-                height: calc(100vh - 116px);
-            }
-            .info-card {
-                padding: 18px;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <title>Curiosidades Incríveis</title>
+  <meta name="description" content="Descubra curiosidades surpreendentes sobre o espaço, os oceanos e o mundo natural.">
+  <meta property="og:title" content="Curiosidades Incríveis">
+  <meta property="og:description" content="Fatos interessantes para alimentar sua curiosidade.">
+  <!-- Para campanhas, configure aqui o pixel/tag oficial da plataforma de anúncios. -->
+  <style>
+    :root { --bg:#07111f; --panel:#101f33; --text:#f4f7fb; --muted:#b8c5d6; --gold:#ffc857; --cyan:#55d6be; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .hero { min-height:68vh; padding:76px 22px 54px; display:grid; place-items:center; text-align:center; background:radial-gradient(ellipse at top,#183c5b 0%,#0a1a2d 48%,#07111f 100%); }
+    .hero-inner { max-width:850px; }
+    .eyebrow { color:var(--cyan); text-transform:uppercase; letter-spacing:.18em; font-size:.78rem; font-weight:800; }
+    h1 { font-size:clamp(2.4rem,7vw,5rem); line-height:1.03; margin:16px 0; letter-spacing:-.04em; }
+    .hero p { max-width:660px; margin:0 auto; color:var(--muted); font-size:clamp(1rem,2vw,1.2rem); }
+    .scroll-note { display:inline-block; margin-top:30px; color:#dce7f3; font-size:.9rem; }
+    main { max-width:1050px; margin:0 auto; padding:55px 22px 80px; }
+    .section-heading { margin-bottom:25px; }
+    .section-heading h2 { font-size:clamp(1.7rem,4vw,2.5rem); margin:0 0 8px; }
+    .section-heading p { margin:0; color:var(--muted); }
+    .cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+    .fact { background:linear-gradient(145deg,#14263b,#0d1a2b); border:1px solid #253a52; border-radius:18px; padding:24px; }
+    .fact .emoji { font-size:2rem; }
+    .fact h3 { margin:12px 0 8px; font-size:1.18rem; }
+    .fact p { margin:0; color:var(--muted); }
+    .note { margin-top:25px; border-left:3px solid var(--cyan); padding:12px 16px; color:var(--muted); background:#0c1a2a; border-radius:0 10px 10px 0; }
+    footer { border-top:1px solid #1e3045; padding:24px 20px; text-align:center; color:#93a5ba; font-size:.85rem; }
+    /* Camada promocional persistente sobre o conteúdo. */
+    .promo-overlay { position:fixed; inset:0; z-index:1000; display:grid; place-items:center; padding:20px; background:rgba(2,8,17,.78); backdrop-filter:blur(7px); }
+    .promo-card { position:relative; width:min(100%,440px); overflow:hidden; border:1px solid rgba(255,200,87,.55); border-radius:24px; padding:32px 27px 26px; text-align:center; background:linear-gradient(155deg,#182d45 0%,#0b1727 72%); box-shadow:0 25px 90px rgba(0,0,0,.55); }
+    .promo-card::before { content:""; position:absolute; top:0; left:0; right:0; height:5px; background:linear-gradient(90deg,var(--gold),#fff0b2,var(--cyan)); }
+    .brand-mark { display:inline-grid; place-items:center; width:64px; height:64px; margin:3px auto 14px; border-radius:18px; color:#142033; font-size:1.8rem; font-weight:900; background:linear-gradient(135deg,#ffe49a,var(--gold)); box-shadow:0 8px 28px rgba(255,200,87,.16); }
+    .promo-card h2 { margin:0; font-size:clamp(1.9rem,7vw,2.55rem); letter-spacing:-.04em; }
+    .promo-card h2 span { color:var(--gold); }
+    .promo-card .tagline { margin:9px 0 19px; color:#d0dbea; }
+    .promo-benefit { margin:0 auto 21px; padding:13px 14px; border-radius:13px; background:rgba(255,255,255,.055); color:#e5edf7; font-size:.94rem; }
+    .cta { display:flex; justify-content:center; align-items:center; min-height:54px; width:100%; padding:14px 18px; border-radius:13px; background:linear-gradient(90deg,#ffd976,#ffbd35); color:#152033; font-weight:900; text-decoration:none; letter-spacing:.035em; box-shadow:0 8px 24px rgba(255,190,53,.2); transition:transform .18s,filter .18s; }
+    .cta:hover { transform:translateY(-2px); filter:brightness(1.04); }
+    .smallprint { margin:15px 0 0; color:#aebed0; font-size:.75rem; line-height:1.5; }
+    .age-note { margin-top:9px; color:#d4deea; font-size:.75rem; }
+    @media (max-width:760px) { .cards { grid-template-columns:1fr; } .hero { min-height:58vh; padding-top:60px; } main { padding-top:42px; } .fact { padding:21px; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none !important; } }
+  </style>
 </head>
 <body>
-
-    <noscript>
-        <div class="error-msg">É necessário habilitar o JavaScript para acessar a Super Acertos Net.</div>
-    </noscript>
-
-    <!-- Cabeçalho -->
-    <header>
-        <div class="brand-logo">
-            ⚡ SUPER ACERTOS
-            <span class="brand-badge">NET</span>
-        </div>
-    </header>
-
-    <!-- Conteúdo Principal -->
-    <div id="main-content">
-        
-        <!-- Seção 1: Aplicação / Jogo em Iframe -->
-        <section id="sec-jogar" class="view-section active">
-            <div id="iframe-container">
-                <iframe id="embeddedIframe"
-                        allow="clipboard-read; clipboard-write"
-                        loading="lazy"
-                        sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-modals allow-clipboard-read allow-clipboard-write">
-                    <p>Se o aplicativo não carregar, acesse diretamente: 
-                       <a href="https://app.superacertos.club/pr/N0FedbPs" target="_blank" rel="noopener">Super Acertos App</a>
-                    </p>
-                </iframe>
-            </div>
-        </section>
-
-        <!-- Seção 2: Informações do Sistema & Cotações -->
-        <section id="sec-sobre" class="view-section">
-            <div class="info-container">
-                <div class="info-card">
-                    <h2>Bem-vindo ao Super Acertos Net</h2>
-                    <p>A sua experiência premium em apostas online com total facilidade e máxima segurança. Acompanhe os resultados e faça seus jogos em um ambiente otimizado.</p>
-
-                    <!-- Bloco de Promoções -->
-                    <div class="promo-box">
-                        <h3>🎁 Programa de Bônus Exclusivos</h3>
-                        <ul class="promo-list">
-                            <li>✨ <strong>30% de Bônus:</strong> Para novos usuários no primeiro depósito de até R$ 500,00.</li>
-                            <li>🌟 <strong>20% de Bônus:</strong> Aplicado no primeiro depósito realizado em dias de Federal.</li>
-                            <li>⚡ <strong>15% de Bônus:</strong> Válido para o primeiro depósito em dias normais.</li>
-                        </ul>
-                    </div>
-
-                    <!-- Tabela de Premiações -->
-                    <h3 style="color: var(--text-light); margin-top: 20px; font-size: 1.1rem;">📊 Tabela de Cotações</h3>
-                    <div class="table-wrapper">
-                        <table>
-                            <thead>
-                                <tr>
-                                    <th>Modalidade</th>
-                                    <th>Multiplicador / Retorno</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr><td><strong>Grupo</strong></td><td>20,00</td></tr>
-                                <tr><td><strong>Dezena</strong></td><td>80,00</td></tr>
-                                <tr><td><strong>Centena</strong></td><td>800,00</td></tr>
-                                <tr><td><strong>Milhar</strong></td><td>8.000,00</td></tr>
-                                <tr><td><strong>Duque de Grupo</strong></td><td>180,00</td></tr>
-                                <tr><td><strong>Terno de Grupo</strong></td><td>1.500,00</td></tr>
-                                <tr><td><strong>Quadra de Grupo</strong></td><td>1.000,00</td></tr>
-                                <tr><td><strong>Quina de Grupo (8/5)</strong></td><td>1.000,00</td></tr>
-                                <tr><td><strong>Sena de Grupo</strong></td><td>1.000,00</td></tr>
-                                <tr><td><strong>Duque de Dezena</strong></td><td>300,00</td></tr>
-                                <tr><td><strong>Terno de Dezena Seco</strong></td><td>10.000,00</td></tr>
-                                <tr><td><strong>Terno de Dezena</strong></td><td>5.000,00</td></tr>
-                                <tr><td><strong>Passe Vai</strong></td><td>90,00</td></tr>
-                                <tr><td><strong>Passe Vai e Vem</strong></td><td>45,00</td></tr>
-                            </tbody>
-                        </table>
-                    </div>
-
-                    <!-- Suporte Directo -->
-                    <a href="https://api.whatsapp.com/send?phone=5583993370071" target="_blank" class="btn-whatsapp">
-                        💬 Falar com Atendimento no WhatsApp
-                    </a>
-                </div>
-            </div>
-        </section>
-
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Explore • Aprenda • Descubra</div>
+      <h1>O mundo é mais curioso do que parece.</h1>
+      <p>De criaturas que brilham no fundo do mar a fenômenos espaciais impressionantes, descubra fatos que mudam a forma de enxergar o cotidiano.</p>
+      <a class="scroll-note" href="#curiosidades">Role para descobrir ↓</a>
     </div>
+  </header>
 
-    <!-- Barra de Navegação Inferior -->
-    <footer>
-        <button id="btn-tab-jogar" class="nav-btn active" onclick="navegarPara('jogar')">
-            🎮 Plataforma
-        </button>
-        <button id="btn-tab-sobre" class="nav-btn" onclick="navegarPara('sobre')">
-            ℹ️ Informações e Cotações
-        </button>
-    </footer>
+  <main id="curiosidades">
+    <div class="section-heading">
+      <h2>3 curiosidades para surpreender você</h2>
+      <p>Pequenas descobertas sobre o planeta e o universo.</p>
+    </div>
+    <section class="cards" aria-label="Curiosidades">
+      <article class="fact">
+        <div class="emoji" aria-hidden="true">🌊</div>
+        <h3>O oceano ainda guarda mistérios</h3>
+        <p>Grande parte do fundo oceânico continua sem observação direta detalhada. Novas tecnologias ajudam pesquisadores a mapear regiões que ainda conhecemos pouco.</p>
+      </article>
+      <article class="fact">
+        <div class="emoji" aria-hidden="true">🌌</div>
+        <h3>Olhar para o céu é olhar para o passado</h3>
+        <p>A luz leva tempo para viajar. Por isso, quando observamos objetos muito distantes, vemos a luz que eles emitiram há muito tempo.</p>
+      </article>
+      <article class="fact">
+        <div class="emoji" aria-hidden="true">🐙</div>
+        <h3>Polvos são animais extraordinários</h3>
+        <p>Polvos conseguem mudar a cor e a textura da pele, uma habilidade que ajuda na camuflagem e na comunicação com o ambiente.</p>
+      </article>
+    </section>
+    <div class="note"><strong>Curiosidade extra:</strong> a natureza está cheia de adaptações surpreendentes — e a ciência continua encontrando novas perguntas para investigar.</div>
+  </main>
 
-    <!-- Lógica JavaScript -->
-    <script>
-        // Inicialização do Iframe com parâmetro para evitar Cache
-        document.addEventListener('DOMContentLoaded', function() {
-            const iframe = document.getElementById('embeddedIframe');
-            iframe.src = 'https://app.superacertos.club/pr/N0FedbPs?t=' + Date.now();
-        });
+  <footer>
+    Conteúdo informativo e educativo. As curiosidades são apresentadas para entretenimento e aprendizado.
+  </footer>
 
-        // Alternância de Telas / Abas
-        function navegarPara(aba) {
-            const secJogar = document.getElementById('sec-jogar');
-            const secSobre = document.getElementById('sec-sobre');
-            const btnJogar = document.getElementById('btn-tab-jogar');
-            const btnSobre = document.getElementById('btn-tab-sobre');
-
-            if (aba === 'jogar') {
-                secJogar.classList.add('active');
-                secSobre.classList.remove('active');
-                btnJogar.classList.add('active');
-                btnSobre.classList.remove('active');
-            } else if (aba === 'sobre') {
-                secSobre.classList.add('active');
-                secJogar.classList.remove('active');
-                btnSobre.classList.add('active');
-                btnJogar.classList.remove('active');
-            }
-        }
-    </script>
+  <section class="promo-overlay" id="promo" role="dialog" aria-modal="true" aria-labelledby="promo-title">
+    <div class="promo-card">
+      <div class="brand-mark" aria-hidden="true">S</div>
+      <div class="eyebrow">Conheça a plataforma</div>
+      <h2 id="promo-title">Super<span>Acertos</span></h2>
+      <p class="tagline">Acesse o site oficial e confira as informações da plataforma.</p>
+      <div class="promo-benefit">Entre para conhecer a experiência SuperAcertos e veja os detalhes diretamente no site oficial.</div>
+      <a class="cta" href="https://superacertos.net.br/" target="_blank" rel="noopener noreferrer">CADASTRE-SE</a>
+      <p class="smallprint">Ao continuar, você será direcionado para superacertos.net.br. Leia os termos e as regras antes de usar a plataforma.</p>
+    </div>
+  </section>
+  <script>
+    // O card promocional permanece visível e não pode ser fechado.
+  </script>
 </body>
 </html>
