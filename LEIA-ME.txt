@@ -1,0 +1,25 @@
+SUPER ACERTOS — PACOTE PARA GITHUB PAGES
+Domínio assumido: https://superacertos.net.br/
+
+ANTES DE PUBLICAR
+- Faça uma cópia de segurança dos arquivos atualmente publicados. Mudanças na página inicial podem afetar posições existentes.
+- Preserve o CNAME existente, DNS, HTTPS, verificação do Search Console e sua configuração de Analytics. Caso a verificação esteja em meta tag no HTML antigo, copie a tag para o novo <head>. Não compartilhe tokens.
+- Se o site já usa robots.txt e sitemap.xml, mescle os arquivos sem excluir regras necessárias nem URLs existentes.
+- Confirme que os textos são corretos e que o uso/divulgação do aplicativo está autorizado na sua região. Nenhuma autorização, vínculo oficial, desempenho ou ganhos foram presumidos.
+
+COMO PUBLICAR
+1. Extraia o ZIP e copie index.html, favicon.png e compartilhar.png para a pasta publicada pelo GitHub Pages.
+2. Use robots.txt e sitemap.xml se não existirem; caso existam, preserve as entradas atuais e adicione o necessário.
+3. Faça um commit na branch/pasta que o GitHub Pages já publica. Não altere o domínio personalizado existente.
+4. Abra https://superacertos.net.br/ em uma janela anônima e confira o layout, HTTPS, redirecionamentos e o botão de acesso.
+5. No Google Search Console, inspecione a URL https://superacertos.net.br/ e solicite indexação. Envie sitemap.xml se o endereço do sitemap for esse.
+6. Monitore as impressões, cliques e posição da consulta "super acertos" antes e depois da mudança. Não há garantia de indexação, primeira posição ou citação na IA do Google.
+
+ARQUIVOS
+index.html — página responsiva, HTML estático, sem dependências externas.
+favicon.png — ícone tipográfico original não oficial.
+compartilhar.png — imagem de compartilhamento original.
+robots.txt — orientações de rastreamento.
+sitemap.xml — URL inicial canônica.
+
+Botões: https://app.superacertos.club/pr/N0FedbPs
